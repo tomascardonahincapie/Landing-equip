@@ -13,7 +13,7 @@ body {
 
 /* HERO */
 .hero {
-  min-height: 100vh;
+  min-height:100vh;
   display: flex;
   align-items: center;
   background-image: url('../img/d35ab4dd-4ff6-4419-b6d2-73449bb6bde8.png');
